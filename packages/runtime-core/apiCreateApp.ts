@@ -19,8 +19,7 @@ export function createAppAPI<HostElement>(
     const app: App = {
       mount(rootContainer: HostElement) {
         const message = rootComponent.render!()
-        render(message, rootContainer 
-        )
+        render(message, rootContainer)
       }
     }
     return app
