@@ -1,8 +1,12 @@
-import { createApp } from 'chibivue'
-
+import { createApp, h } from 'chibivue'
 
 const app = createApp({
-  render: () => `<h1>Hello Chibivue!</h1>`  
+  render() {
+    return h('div', {}, [
+      h('p', {}, ['Hello world.']),
+      h('button', {}, ['click me!']),
+    ])
+  },
 })
 
 app.mount('#app')
